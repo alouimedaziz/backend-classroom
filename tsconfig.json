@@ -20,6 +20,7 @@
     /* Interop & correctness */
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
+    "ignoreDeprecations": "6.0",
 
     /* Build output */
     "sourceMap": true,
